@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/images/about/pizza_maker_cursor.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galerie Photos | Mons et Merveilles</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Page transition -->
+    <div class="transition">
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+    </div>
+
+    <div data-barba="wrapper" id="app">
+      <!-- Header -->
+      <header class="header">
+        <span class="header__logo">Mons <span>&</span> Merveilles</span>
+        <nav class="header__nav">
+          <a href="/">Accueil</a>
+          <a href="/menu.html">La Carte</a>
+          <a href="/galery.html">Galerie</a>
+        </nav>
+      </header>
+
+      <!-- Main Content -->
+      <main data-barba="container" data-barba-namespace="galery">
+
+         <!-- Hero -->
+        <section class="hero">
+          <h1 class="hero__title" data-animation="text-reveal">
+            <span><span>Galerie</span></span>
+            <span><span>Photos</span></span>
+          </h1>
+          <p class="hero__subtitle" data-animation="fade-up">
+            Pizzeria Artisanale depuis 2005
+          </p>
+        </section>
+
+        <!-- Gallery -->
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <div class="cards">
+                <div class="custom-card card1" id="1" style=" z-index: 2;">
+                  <div class="card-content">
+                    <h2 class="card-title">Notre restaurant</h2>
+                    <p class="card-description">Ambiance bodéga, diffusion des matchs, ambiance conviviale.</p>
+                  </div>
+                  <div class="card-img">
+                    <img src="/images/galery/restaurant.jpg" alt="Notre restaurant" />
+                  </div>
+                </div>
+                <div class="custom-card card2" id="2" style=" z-index: 3;">
+                  <div class="card-content">
+                    <h2 class="card-title">Nos pizzas incontournables</h2>
+                    <p class="card-description">Nos pizzas maison, appréciées depuis toujours par nos clients depuis 2005.</p>
+                  </div>
+                  <div class="card-img">
+                    <img src="/images/pizzas/gourmet.jpg" alt="Pizzas signatures" />
+                  </div>
+                </div>
+                <div class="custom-card card3" id="3" style="z-index: 4;">
+                  <div class="card-content">
+                    <h2 class="card-title">Nos créations éphémères</h2>
+                    <p class="card-description">Nos pizzas, revisitées avec soin avec des ingrédients locaux.</p>
+                  </div>
+                  <div class="card-img">
+                    <img src="/images/pizzas/classiques.jpg" alt="Pizzas éphémères" />
+                  </div>
+                </div>
+                <div class="custom-card card4" id="4" style="z-index: 5;">
+                  <div class="card-content">
+                    <h2 class="card-title">Notre traiteur</h2>
+                    <p class="card-description">Pour les événements, les entreprises, les familles. N'hésitez pas à nous contacter pour plus d'informations.</p>
+                  </div>
+                  <div class="card-img">
+                    <img src="/images/galery/caterer.jpg" alt="Le traiteur" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+          <div class="footer__content">
+            <div class="footer__column">
+              <h4>Mons et Merveilles</h4>
+              <p>Pizzeria artisanale depuis 2005</p>
+              <p>Préparation traditionnelle au feu de bois</p>
+              <p>Avec le coeur dans la cuisine !</p>
+            </div>
+            <div class="footer__column">
+              <h4>Horaires</h4>
+              <p>Mardi : 11h30 - 13h00 | 18h00 - 21h00</p>
+              <p>Mercredi : 17h00 - 21h00</p>
+              <p>Jeudi à Samedi : 11h00 - 13h00 | 17h00 - 21h00</p>
+              <p>Fermé le lundi et dimanche</p>
+            </div>
+            <div class="footer__column">
+              <h4>Contact</h4>
+              <p>5 Pl. du Languedoc, 31280 Mons</p>
+              <p>Tél: 05 34 66 14 38</p>
+              <a href="mailto:contact@mons-merveilles.fr">contact@mons-merveilles.fr</a>
+            </div>
+          </div>
+          <div class="footer__bottom">
+            <p>&copy; 2026 | Pizzeria Mons et Merveilles. Tous droits réservés.</p>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+// ---------------------------------------------------------------------------
+// Page transition
+// ---------------------------------------------------------------------------
+
+.transition {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 999;
+  pointer-events: none;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  will-change: transform;
+
+  .block {
+    // 1, 3, 5
+    &:nth-child(odd) { //odd = white
+      background-color: var(--color-white);
+    }
+    &:nth-child(even) { //even = red
+      background-color: var(--color-red);
+    }
+
+    // 2 
+    &:nth-child(9), &:nth-child(11), &:nth-child(13), &:nth-child(15) {
+      background-color: var(--color-red);
+    }
+    &:nth-child(10), &:nth-child(12), &:nth-child(14), &:nth-child(16) {
+      background-color: var(--color-white);
+    }
+
+    // 4
+    &:nth-child(25), &:nth-child(27), &:nth-child(29), &:nth-child(31) {
+      background-color: var(--color-red);
+    }
+    &:nth-child(26), &:nth-child(28), &:nth-child(30), &:nth-child(32) {
+      background-color: var(--color-white);
+    }
+
+    // 6
+    &:nth-child(41), &:nth-child(43), &:nth-child(45), &:nth-child(47) {
+      background-color: var(--color-red);
+    }
+    &:nth-child(42), &:nth-child(44), &:nth-child(46), &:nth-child(48) {
+      background-color: var(--color-white);
+    }
+  }
+}

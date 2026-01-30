@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/images/about/pizza_maker_cursor.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Carte | Mons et Merveilles</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Page transition -->
+    <div class="transition">
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+    </div>
+
+    <div data-barba="wrapper" id="app">
+      <!-- Header -->
+      <header class="header">
+        <span class="header__logo">Mons <span>&</span> Merveilles</span>
+        <nav class="header__nav">
+          <a href="/">Accueil</a>
+          <a href="/menu.html">La Carte</a>
+          <a href="/galery.html">Galerie</a>
+        </nav>
+      </header>
+
+      <!-- Main Content -->
+      <main data-barba="container" data-barba-namespace="menu">
+
+        <!-- Hero -->
+        <section class="hero">
+          <h1 class="hero__title" data-animation="text-reveal">
+            <span><span>La Carte</span></span>
+          </h1>
+          <p class="hero__subtitle" data-animation="fade-up">
+            Pizzeria Artisanale depuis 2005
+          </p>
+        </section>
+
+        <!-- Pizza rotating animations -->
+        <section class="menu-section">
+          <div class="menu-section__pizza-rotating">
+              <div class="pizza-rotating" data-animation="pizza-rotation">
+                <div class="pizza-rotating__image">
+                  <img src="/images/pizzas/gourmet.jpg" alt="Pizza tournante" />
+                </div>
+              </div>
+              <div class="pizza-rotating" data-animation="pizza-rotation">
+                <div class="pizza-rotating__image">
+                  <img src="/images/pizzas/signatures.jpg" alt="Pizza tournante" />
+                </div>
+              </div>
+              <div class="pizza-rotating" data-animation="pizza-rotation">
+                <div class="pizza-rotating__image">
+                  <img src="/images/pizzas/classiques.jpg" alt="Pizza tournante" />
+                </div>
+              </div>
+            </div>
+
+          <!-- Menu -->
+
+          <div class="menu-section__category">
+            <h2>Pizza du Mois</h2>
+            <div class="menu-item">
+              <div class="menu-item__name">La Maxi Pizza</div>
+              <div class="menu-item__ingredients">Crème Fraîche, Brie De Meaux, Munster, Reblochon, Saint Nectaire, Cantal, Cabecou, Fourme D'Ambert Et Cheddar</div>
+              <div class="menu-item__price">15.30€ / 17.30€</div>
+            </div>
+          </div>
+
+          <div class="menu-section__category">
+            <h2>Les Classiques</h2>
+            <div class="menu-item">
+              <div class="menu-item__name">Margarita</div>
+              <div class="menu-item__ingredients">Sauce tomate, fromage, olive</div>
+              <div class="menu-item__price">8.10€ / 10.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Reine</div>
+              <div class="menu-item__ingredients">Sauce tomate, jambon, champignon, fromage, olive</div>
+              <div class="menu-item__price">9.10€ / 11.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Royale</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Jambon, Champignons, Lardons, Oignons, Fromage, Olive</div>
+              <div class="menu-item__price">10.10€ / 12.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Napolitaine</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Câpres, Anchois, Fromage, Olive</div>
+              <div class="menu-item__price">11.10€ / 13.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Calzone</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Jambon, Champignons, Oignons, Œuf, Fromage, Olives</div>
+              <div class="menu-item__price">11.10€ / 13.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Bolognaise</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Bœuf Haché, Fromage, Olives</div>
+              <div class="menu-item__price">10.80€ / 12.80€</div>
+            </div>
+          </div>
+
+          <div class="menu-section__category">
+            <h2>Les Épicées</h2>
+            <div class="menu-item">
+              <div class="menu-item__name">Redoutable</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Chorizo, Merguez, Poivrons, Fromage, Olive</div>
+              <div class="menu-item__price">10.10€ / 12.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Kebab</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Poulet, Dinde, Roquette, Sauce Blanche Et Samouraï, Fromage, Olives</div>
+              <div class="menu-item__price">14.10€ / 16.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Calabraise</div>
+              <div class="menu-item__ingredients">Crème De Chorizo Doux, Spianata Piccante, Burrata, Roquette, Huile D'olive, Oignons Frit</div>
+              <div class="menu-item__price">15.30€ / 17.30€</div>
+            </div>
+          </div>
+
+          <div class="menu-section__category">
+            <h2>Les Végétariennes</h2>
+            <div class="menu-item">
+              <div class="menu-item__name">Vegetarienne</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Champignons, Tomate Fraîche, Poivrons, Fromage, Olive</div>
+              <div class="menu-item__price">11.10€ / 13.10€</div>
+            </div>
+          </div>
+
+          <div class="menu-section__category">
+            <h2>Les Fromagères</h2>
+            <div class="menu-item">
+              <div class="menu-item__name">Fromagère</div>
+              <div class="menu-item__ingredients">Crème Fraîche, Roquefort, Chèvre, Fromage, Camembert AOP, Olives</div>
+              <div class="menu-item__price">12.10€ / 14.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Campagnarde</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Crème Fraîche, Champignons, Chèvre, Miel, Fromage, Olives</div>
+              <div class="menu-item__price">12.10€ / 14.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Savoyarde</div>
+              <div class="menu-item__ingredients">Crème Fraîche, Pomme De Terre, Oignon, Lardons, Tome De Savoie, Fromage, Olives</div>
+              <div class="menu-item__price">13.10€ / 15.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Cabécou</div>
+              <div class="menu-item__ingredients">Crème Fraîche, Cabécou, Lard Fumé, Miel, Roquette, Fromage, Olives</div>
+              <div class="menu-item__price">14.10€ / 16.10€</div>
+            </div>
+          </div>
+
+          <div class="menu-section__category">
+            <h2>Les Gourmandes</h2>
+            <div class="menu-item">
+              <div class="menu-item__name">Norvégienne</div>
+              <div class="menu-item__ingredients">Crème Fraîche, Saumon Fumé, Fromage, Olives</div>
+              <div class="menu-item__price">11.10€ / 13.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">La Tartufo</div>
+              <div class="menu-item__ingredients">Crème Fraîche, Fromage, Oignon Caramélisé, Pleurotes, Salame AOP, Huile De Truffe, Roquette</div>
+              <div class="menu-item__price">12.10€ / 14.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Gaillarde</div>
+              <div class="menu-item__ingredients">Crème Fraîche, Poulet, Tomates Cerise, Parmesan, Roquette, Sauce Caesar, Fromage, Olives</div>
+              <div class="menu-item__price">14.10€ / 16.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Burger</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Bœuf Haché, Roquette, Bacon Grillé, Oignons Frit, Cheddar, Cornichon, Sauce Barbecue, Fromage, Olives</div>
+              <div class="menu-item__price">14.10€ / 16.10€</div>
+            </div>
+          </div>
+
+          <div class="menu-section__category">
+            <h2>Les Signatures</h2>
+            <div class="menu-item">
+              <div class="menu-item__name">Souleilla</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Tartare De Tomates, Roquette, Jambon De Pays, Manchego, Ail, Huile D'Olive, Fromage, Olives</div>
+              <div class="menu-item__price">14.10€ / 16.10€</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item__name">Mons Et Merveilles</div>
+              <div class="menu-item__ingredients">Sauce Tomate, Carpaccio De Bœuf, Parmesan, Roquette, Huile D'Olive, Fromage, Olives</div>
+              <div class="menu-item__price">14.80€ / 16.80€</div>
+            </div>
+          </div>
+        </section>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+          <div class="footer__content">
+            <div class="footer__column">
+              <h4>Mons et Merveilles</h4>
+              <p>Pizzeria artisanale depuis 2005</p>
+              <p>Préparation traditionnelle au feu de bois</p>
+              <p>Avec le coeur dans la cuisine !</p>
+            </div>
+            <div class="footer__column">
+              <h4>Horaires</h4>
+              <p>Mardi : 11h30 - 13h00 | 18h00 - 21h00</p>
+              <p>Mercredi : 17h00 - 21h00</p>
+              <p>Jeudi à Samedi : 11h00 - 13h00 | 17h00 - 21h00</p>
+              <p>Fermé le lundi et dimanche</p>
+            </div>
+            <div class="footer__column">
+              <h4>Contact</h4>
+              <p>5 Pl. du Languedoc, 31280 Mons</p>
+              <p>Tél: 05 34 66 14 38</p>
+              <a href="mailto:contact@mons-merveilles.fr">contact@mons-merveilles.fr</a>
+            </div>
+          </div>
+          <div class="footer__bottom">
+            <p>&copy; 2026 | Pizzeria Mons et Merveilles. Tous droits réservés.</p>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
